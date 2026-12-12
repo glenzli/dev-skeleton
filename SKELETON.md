@@ -43,10 +43,12 @@ implementation facts.
 - README files may serve product, installation, public documentation, or package-specific needs;
   internal navigation must not depend on overloading them.
 - Source entries, module declarations, schemas, build files, and tests describe current mechanics.
-- Skills should improve the model's judgment with missing context. They should not require ceremony
-  where the task is already clear and low risk.
-- Large cohesive owners are acceptable. Mixed lifecycle, policy, or failure ownership is the actual
-  reason to reconsider a boundary.
+- Skills should surface tradeoffs and evidence that can change a design decision. Leave the method
+  open unless correctness or a project constraint requires a particular one.
+- A cohesive owner can be large and locally complex. Revisit boundaries when the same fix keeps
+  spreading across implementations or a shared flow couples independent callers.
+- Representative cases help detect changes in behavior. The intended contract guides how to
+  interpret those changes.
 
 ## Stable Constraints
 
